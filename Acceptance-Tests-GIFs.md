@@ -13,5 +13,8 @@ GIFs are created for each acceptance test that was listed in the issues. Each GI
 * US-9: Modify User
 
 ## US-1
-![US-1 Gif](https://i.gyazo.com/76016c9b127ed374b3e6eb97a731ee3e.gif)
+![US-1 Gif](https://i.gyazo.com/88f455d24a06770e8b187a83e36f8fc7.gif)
+
+## US-2
+![US-2 Gif](https://i.gyazo.com/76016c9b127ed374b3e6eb97a731ee3e.gif)
 Links to AT-1.
