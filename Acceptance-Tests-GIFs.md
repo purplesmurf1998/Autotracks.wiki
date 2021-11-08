@@ -13,5 +13,5 @@ US-8: Modify Dealership
 US-9: Modify User
 
 ## US-1
-https://gyazo.com/76016c9b127ed374b3e6eb97a731ee3e
+
 Links to AT-1.
