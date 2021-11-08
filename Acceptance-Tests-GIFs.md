@@ -13,8 +13,30 @@ GIFs are created for each acceptance test that was listed in the issues. Each GI
 * US-9: Modify User
 
 ## US-1
+Link to [AT-1](https://github.com/purplesmurf1998/Autotracks/issues/8)
 ![US-1 Gif](https://i.gyazo.com/88f455d24a06770e8b187a83e36f8fc7.gif)
 
 ## US-2
+Link to [AT-2](https://github.com/purplesmurf1998/Autotracks/issues/9)
 ![US-2 Gif](https://i.gyazo.com/76016c9b127ed374b3e6eb97a731ee3e.gif)
-Links to AT-1.
+
+## US-3 [AT-3](https://github.com/purplesmurf1998/Autotracks/issues/10)
+![US-3 Gif](https://i.gyazo.com/f8d577b676c8f00b8f693c8624cee517.gif)
+
+## US-4 [AT-4](https://github.com/purplesmurf1998/Autotracks/issues/11)
+![US-4 Gif](https://i.gyazo.com/fca4d1cc785d4c53d704fca776e4390b.gif)
+
+## US-5 [AT-5](https://github.com/purplesmurf1998/Autotracks/issues/12)
+![US-5 Gif](https://i.gyazo.com/7a221ee1eec1cba7a067cffd15cbc793.gif)
+
+## US-6 [AT-6](https://github.com/purplesmurf1998/Autotracks/issues/13)
+![US-6 Gif](https://i.gyazo.com/41e567af18b826550576354c0976491c.gif)
+
+## US-7 [AT-7](https://github.com/purplesmurf1998/Autotracks/issues/14)
+![US-7 Gif](https://i.gyazo.com/9f1225a33e048024cc26de4f11d00f1f.gif)
+
+## US-8 [AT-8](https://github.com/purplesmurf1998/Autotracks/issues/15)
+![US-8 Gif](https://i.gyazo.com/14c58182b184cd70f1aecf41299ba863.gif)
+
+## US-9 [AT-9](https://github.com/purplesmurf1998/Autotracks/issues/16)
+![US-8 Gif](https://i.gyazo.com/9daba0e8b00f39099f712d0159a0f397.gif)
