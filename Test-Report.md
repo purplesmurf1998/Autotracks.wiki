@@ -2,26 +2,22 @@
 
 ## 6.1 Unit Testing
 
-The app followed the MVC pattern design and it was aimed to have a test coverage over 70% for the controller methods. The unit testing frameworks that were used are Mocha, Chai, and Chai-http. The code makes API calls to achieve certain purposes such as the following:
-Creating admin/user/dealership instance
-Refusing to create a duplicate admin instance 
-Fetching admin/user/dealership instance/s
-Fetching  admin/user instance filtered with select/populate
-Updating admin/user/dealership names.
-Deleting admin/user/dealership instance
-Signing admin/user in/out
-Verifying admin/user tokens upon signing in
-The tests that were carried out tested all the API calls of the aforementioned features. The total tests were 18 tests. They all pass as demonstrated in the screenshot below:
+The app followed the MVC pattern design and it was aimed to have a test coverage over 70% for the controller methods. The unit testing frameworks that were used are Mocha, Chai, and Chai-http. The code makes API calls to achieve certain purposes.
 
+A detailed overview of the unit tests that were carried out are provided in [this](https://docs.google.com/spreadsheets/d/17OnN27DSSX3boFbyEiuHy18RSRhNzSnsEhcJTfJe1qQ/edit?usp=sharing) google sheet
 
+The tests that were carried out tested the success/error scenarios of all the API calls. The total tests are 45 tests. They all pass as demonstrated in the screenshot below:
+
+![unit_test](https://cdn.discordapp.com/attachments/867254314774691844/922233017697726505/unknown.png)
 
 
 ## 6.2 Test code coverage
 
-The goal was to achieve over 70% statement test coverage for the controller’s methods. However, the test coverage report shows the following results:
+The goal was to achieve over 70% statement & branch test coverage for the controller’s methods. The test coverage report is shown below:
 
-As shown above, the controller’s methods had over 81.48% for statements coverage, 52.5% for branch coverage and 100% for functions coverage. The objective of this release was met, nevertheless, it was noticed that the branch coverage had a low percentage. The goal for the next release is to enhance branch testing and achieve over 60% coverage at least.
+![coverage report](https://cdn.discordapp.com/attachments/867254314774691844/922257510738579456/unknown.png)
 
+![coverage report #2](https://cdn.discordapp.com/attachments/867254314774691844/922257608562319400/unknown.png)
 
 ## 6.3 Acceptance Testing
 The acceptance tests were designed based on the most prominent user stories for this release. 9 issues were created in github with the label “acceptance-test” and the milestone “Release 1 Acceptance Tests”. Each acceptance test had a list of criteria that needed to pass and be addressed by the Product Owner. The product owner tested the user stories by following the criteria that were specified. The Product Owner had to validate and approve all the criteria for each user story. The product owner signed off on all the acceptance tests that were prepared for this release.
