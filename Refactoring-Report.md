@@ -3,4 +3,4 @@ The code was refactored gradually. At first, the objective of writing the code i
 
 #### Link to the refactoring report:
  
-##### https://docs.google.com/spreadsheets/d/13VGN9F1DedVvsDcYheWZRK3_kEfALvktnp9DFqNwlqQ/edit?usp=sharing 
+https://docs.google.com/spreadsheets/d/13VGN9F1DedVvsDcYheWZRK3_kEfALvktnp9DFqNwlqQ/edit?usp=sharing 
