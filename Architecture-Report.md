@@ -21,7 +21,7 @@ https://drive.google.com/file/d/17mpPYH_xEU8Xe937wBuLlNfsgTnzq3oT/view?usp=shari
 ## 4.3 Component Diagram 
 This Component Diagram is a visual representation of the “big picture” of the system, with components themselves being representations of literal Vue components, Mongoose methods and Axios API calls. This also includes components which have yet to be implemented in code, such as the QR code system and the interactive map. Users of this system will have restricted access to the components listed in the “Application” section, matching their permissions assigned by the System Administrator.
 
-Link to domain diagram: https://docs.google.com/document/d/1nFF_wsAYDjZ3w6r9g0R8R9vwCHdIbI1NVoDE0cmUAUA/edit?usp=sharing
+Link to component diagram: https://docs.google.com/document/d/1nFF_wsAYDjZ3w6r9g0R8R9vwCHdIbI1NVoDE0cmUAUA/edit?usp=sharing
 
 ## 4.4 ER Diagram 
 
