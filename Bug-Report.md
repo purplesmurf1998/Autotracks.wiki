@@ -15,3 +15,6 @@ https://docs.google.com/document/d/1O_Lb1-UebbOYBlC9U_5uJLksOeYbVrjt5kB9GV-gbjI
 
 Here is the link to sprint #5 bug report: 
 https://docs.google.com/document/d/1-FqbxvMyp0A-jDdq8eajCfzNypXULaypDR6p_UOQ0ME
+
+Here is the link to sprint #6 bug report: 
+https://docs.google.com/document/d/18EaFBoO8Py_jFG9eX6rN7zhqf67zRRWvEw-o2dLfhlc
