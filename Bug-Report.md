@@ -11,7 +11,7 @@ Here is the link to sprint #3 bug report:
 https://docs.google.com/document/d/17l2ipLlMoFbK5MfpDnQ85Vpt4rdYcr91/edit?usp=sharing&ouid=106280062951646451085&rtpof=true&sd=true
 
 Here is the link to sprint #4 bug report: 
-https://docs.google.com/document/d/1GZVGCeylKSkQmuOOcYJheRBkXtmhNvGF/edit?usp=sharing&ouid=116507278365135160952&rtpof=true&sd=true 
+https://docs.google.com/document/d/1O_Lb1-UebbOYBlC9U_5uJLksOeYbVrjt5kB9GV-gbjI
 
 Here is the link to sprint #5 bug report: 
-https://docs.google.com/document/d/1-FqbxvMyp0A-jDdq8eajCfzNypXULaypDR6p_UOQ0ME/edit?usp=sharing 
+https://docs.google.com/document/d/1-FqbxvMyp0A-jDdq8eajCfzNypXULaypDR6p_UOQ0ME
