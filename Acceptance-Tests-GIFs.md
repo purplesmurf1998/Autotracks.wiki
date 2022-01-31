@@ -74,11 +74,11 @@ Link to [AT-13](https://github.com/purplesmurf1998/Autotracks/issues/70)
 
 ## US-14 
 Link to [AT-14](https://github.com/purplesmurf1998/Autotracks/issues/71)
-![US-8 Gif]()
+![US-8 Gif](https://cdn.discordapp.com/attachments/805485714720555038/937523059936616489/US-14.gif)
 
 ## US-15 
 Link to [AT-15](https://github.com/purplesmurf1998/Autotracks/issues/72)
-![US-8 Gif]()
+![US-8 Gif](https://cdn.discordapp.com/attachments/805485714720555038/937524461970800640/US-15.gif)
 
 ## US-16 
 Link to [AT-16](https://github.com/purplesmurf1998/Autotracks/issues/73)
@@ -86,4 +86,4 @@ Link to [AT-16](https://github.com/purplesmurf1998/Autotracks/issues/73)
 
 ## US-17 
 Link to [AT-17](https://github.com/purplesmurf1998/Autotracks/issues/82)
-![US-8 Gif]()
+![US-8 Gif](https://cdn.discordapp.com/attachments/805485714720555038/937524796386836500/US-17.gif)
