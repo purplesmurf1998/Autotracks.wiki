@@ -14,6 +14,11 @@ GIFs are created for each acceptance test that was listed in the issues. Each GI
 * US-10: Adding Vehicle to Inventory
 * US-11: Editing Vehicle Properties
 * US-12: Create a Custom Vehicle List
+* US-13: Assigning Salesperson to Vehicle and Making a Sale
+* US-14: Adding a Vehicle to a Custom List
+* US-15: Marking Vehicles as Delivered
+* US-16: Editing Properties of a Vehicle of a Dealership
+* US-17: Subscribe to Events and Receive Alerts
 
 ## US-1
 Link to [AT-1](https://github.com/purplesmurf1998/Autotracks/issues/8)
@@ -62,3 +67,23 @@ Link to [AT-11](https://github.com/purplesmurf1998/Autotracks/issues/68)
 ## US-12 
 Link to [AT-12](https://github.com/purplesmurf1998/Autotracks/issues/69)
 ![US-8 Gif](https://cdn.discordapp.com/attachments/805485714720555038/937518280309092412/US-12.gif)
+
+## US-13 
+Link to [AT-13](https://github.com/purplesmurf1998/Autotracks/issues/70)
+![US-8 Gif](https://cdn.discordapp.com/attachments/805485714720555038/937520629555531786/US-13.gif)
+
+## US-14 
+Link to [AT-14](https://github.com/purplesmurf1998/Autotracks/issues/71)
+![US-8 Gif]()
+
+## US-15 
+Link to [AT-15](https://github.com/purplesmurf1998/Autotracks/issues/72)
+![US-8 Gif]()
+
+## US-16 
+Link to [AT-16](https://github.com/purplesmurf1998/Autotracks/issues/73)
+![US-8 Gif]()
+
+## US-17 
+Link to [AT-17](https://github.com/purplesmurf1998/Autotracks/issues/82)
+![US-8 Gif]()
