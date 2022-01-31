@@ -13,6 +13,7 @@ GIFs are created for each acceptance test that was listed in the issues. Each GI
 * US-9: Modify User
 * US-10: Adding Vehicle to Inventory
 * US-11: Editing Vehicle Properties
+* US-12: Create a Custom Vehicle List
 
 ## US-1
 Link to [AT-1](https://github.com/purplesmurf1998/Autotracks/issues/8)
@@ -57,3 +58,7 @@ Link to [AT-10](https://github.com/purplesmurf1998/Autotracks/issues/67)
 ## US-11 
 Link to [AT-11](https://github.com/purplesmurf1998/Autotracks/issues/68)
 ![US-8 Gif](https://cdn.discordapp.com/attachments/805485714720555038/937517695027544104/US-11.gif)
+
+## US-12 
+Link to [AT-12](https://github.com/purplesmurf1998/Autotracks/issues/69)
+![US-8 Gif](https://cdn.discordapp.com/attachments/805485714720555038/937518280309092412/US-12.gif)
