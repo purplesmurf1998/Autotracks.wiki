@@ -29,6 +29,16 @@ The goal was to achieve over 70% statement & branch test coverage for the contro
 
 ![coverage report #2](https://cdn.discordapp.com/attachments/867254314774691844/927274247624200252/unknown.png)
 
+### Sprint 7
+![coverage report](https://user-images.githubusercontent.com/44450682/161400895-4061039c-53e5-4ae1-bde5-2490378ab501.png)
+
+![coverage report #2](https://user-images.githubusercontent.com/44450682/161400910-9072afcd-9ec1-4804-8a92-0e3a50dee6a2.png)
+
+### Sprint 9
+![coverage report](https://user-images.githubusercontent.com/44450682/161400969-d22f2648-4a31-433a-998c-35b51e295631.png)
+![coverage report #2](https://user-images.githubusercontent.com/44450682/161400974-5ffd618b-de54-474a-804a-7c605846cd31.png)
+
+
 ## 6.3 Acceptance Testing
 The acceptance tests were designed based on the most prominent user stories for this release. 9 issues were created in github with the label “acceptance-test” and the milestone “Release 1 Acceptance Tests”. Each acceptance test had a list of criteria that needed to pass and be addressed by the Product Owner. The product owner tested the user stories by following the criteria that were specified. The Product Owner had to validate and approve all the criteria for each user story. The product owner signed off on all the acceptance tests that were prepared for this release.
 Below is a link to the the acceptance tests in github:
