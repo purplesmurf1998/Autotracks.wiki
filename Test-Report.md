@@ -14,6 +14,10 @@ The tests that were carried out tested the success/error scenarios of all the AP
 ### Sprint 6
 ![unit_test](https://cdn.discordapp.com/attachments/867254314774691844/937049535270768680/unknown.png)
 
+### Sprint 9
+![unit_test](https://user-images.githubusercontent.com/44450682/161400998-b55535d7-f88b-4369-bf41-c2870adf9ba7.png)
+
+
 ## 6.2 Test code coverage
 
 The goal was to achieve over 70% statement & branch test coverage for the controller’s methods. The test coverage report is shown below:
