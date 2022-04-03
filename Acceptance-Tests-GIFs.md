@@ -19,6 +19,11 @@ GIFs are created for each acceptance test that was listed in the issues. Each GI
 * US-15: Marking Vehicles as Delivered
 * US-16: Editing Properties of a Vehicle of a Dealership
 * US-17: Subscribe to Events and Receive Alerts
+* US-18: Download Vehicle QR Code
+* US-19: Dashboard Informational Diagrams
+* US-20: Adding a Vehicle Zone to a Dealership
+* US-21: Modifying a Vehicle Zone
+* US-22: Adding a Vehicle to a Vehicle Zone
 
 ## US-1
 Link to [AT-1](https://github.com/purplesmurf1998/Autotracks/issues/8)
@@ -82,8 +87,28 @@ Link to [AT-15](https://github.com/purplesmurf1998/Autotracks/issues/72)
 
 ## US-16 
 Link to [AT-16](https://github.com/purplesmurf1998/Autotracks/issues/73)
-![US-8 Gif]()
+![US-8 Gif](https://cdn.discordapp.com/attachments/960158551840526397/960158579548123216/US-16.gif)
 
 ## US-17 
 Link to [AT-17](https://github.com/purplesmurf1998/Autotracks/issues/82)
 ![US-8 Gif](https://cdn.discordapp.com/attachments/805485714720555038/937524796386836500/US-17.gif)
+
+## US-18 
+Link to [AT-18](https://github.com/purplesmurf1998/Autotracks/issues/116)
+![US-8 Gif](https://cdn.discordapp.com/attachments/960158551840526397/960158746166833182/US-18.gif)
+
+## US-19 
+Link to [AT-19](https://github.com/purplesmurf1998/Autotracks/issues/117)
+![US-8 Gif](https://cdn.discordapp.com/attachments/960158551840526397/960159976024858664/US-19.gif)
+
+## US-20 
+Link to [AT-20](https://github.com/purplesmurf1998/Autotracks/issues/118)
+![US-8 Gif](https://cdn.discordapp.com/attachments/960158551840526397/960163721215352902/US-20.gif)
+
+## US-21 
+Link to [AT-21](https://github.com/purplesmurf1998/Autotracks/issues/119)
+![US-8 Gif](https://cdn.discordapp.com/attachments/960158551840526397/960164937433514054/US-21.gif)
+
+## US-22 
+Link to [AT-22](https://github.com/purplesmurf1998/Autotracks/issues/120)
+![US-8 Gif](https://cdn.discordapp.com/attachments/960158551840526397/960165783617544223/US-22.gif)
