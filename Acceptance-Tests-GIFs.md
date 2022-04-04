@@ -2,6 +2,9 @@
 
 GIFs are created for each acceptance test that was listed in the issues. Each GIF is linked to a user story acceptance test (US-#) issue which was signed off by the PO
 
+# Acceptance Test Report
+Here is the [link](https://docs.google.com/spreadsheets/d/1QIeHAmxB0QJCVoSocNv40CP8nshZeK5DfyW1zKeaRE0/edit?usp=sharing) to the report outlining every user story work on as well as every feature that has been approved/rejected/scoped out by the team and the PO. The signing off of this report can be found in the screenshot at the end of this wiki page.
+
 * US-1: Register Admin
 * US-2: Log in User
 * US-3: Log out User
@@ -112,3 +115,6 @@ Link to [AT-21](https://github.com/purplesmurf1998/Autotracks/issues/119)
 ## US-22 
 Link to [AT-22](https://github.com/purplesmurf1998/Autotracks/issues/120)
 ![US-8 Gif](https://cdn.discordapp.com/attachments/960158551840526397/960165783617544223/US-22.gif)
+
+# PO Acceptance Sign Off
+![image](https://user-images.githubusercontent.com/44242944/161462440-ae89cfb7-2586-47cb-8ff4-6977ba31e824.png)
